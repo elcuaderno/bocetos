@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>A calmer Daftar</title>
+<meta name="description" content="A new look for the Daftar apps and website: the same screens before and after.">
+<link rel="icon" href="../favicon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Literata;src:url(../fonts/literata-600.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#faf9f5,#2f2f2d);--ink:light-dark(#2a2a28,#e2e2dd);--dim:light-dark(#5f5f58,#b0b0a8);--rule:light-dark(#d8d5cc,#4d4d49);--hot:light-dark(#a85200,#e9b87d);--band:light-dark(#efede6,#272725)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,sans-serif;overflow-x:clip}
+header,section,footer{max-width:1240px;margin:auto;padding:0 clamp(16px,4vw,48px)}
+header{padding-top:clamp(28px,5vw,60px)}
+h1,h2{font-family:Literata,Georgia,serif;line-height:1.12;font-weight:600;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,5vw,52px);color:var(--hot)}h2{font-size:clamp(22px,2.6vw,30px)}
+p{max-width:62ch;margin:.6em 0 0}
+img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:10px}
+.hero{margin:32px 0 0}.hero img{border-radius:14px}
+section{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:24px 56px;padding-block:clamp(36px,5vw,64px)}
+section+section::before{content:"";grid-column:1/-1;border-top:1px solid var(--rule);margin-bottom:clamp(12px,3vw,40px)}
+.p{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,2vw,24px);align-items:start}
+figure{margin:0}figcaption{margin-top:8px;font-size:15px;color:var(--dim)}
+.p figure:last-child figcaption{color:var(--hot);font-weight:600}
+.wide{grid-template-columns:minmax(0,1fr)}
+.end{background:var(--band);margin-top:24px}
+.end footer{padding-block:clamp(36px,5vw,64px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 56px}
+ul{padding-left:1.1em;margin:.7em 0 0}li{margin:.45em 0}
+@media(max-width:820px){section,.end footer{grid-template-columns:minmax(0,1fr)}}
+a{color:var(--hot)}
+@media print{@page{size:A4 landscape;margin:12mm}:root{color-scheme:light;--bg:#fff;--band:#fff}body{font-size:11.5pt}header,section,footer{max-width:none;padding-inline:0}header{padding-top:0}.nav{display:none}.hero{width:205mm;margin-top:6mm}
+section{grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:0 12mm;padding-block:0;break-before:page;break-inside:avoid}section+section::before{display:none}.wide{grid-template-columns:minmax(0,1fr);gap:8mm}.end{margin:0;break-before:page}.end footer{padding-block:0;grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head><body>
+<header><h1>A calmer Daftar, before and after</h1>
+<p>Each pair shows the same screen of the app, drawn by its own code, with the look of today and the new look. All notes in the pictures are invented. This is a proposal of 22 December 2026, and no release has it yet.</p>
+<p class="nav"><a href="calm-look.pdf">Download as PDF</a> · <a href="../index.html">All proposals</a></p>
+<figure class="hero"><picture><source media="(prefers-color-scheme: dark)" srcset="img/mac-dark.webp"><img src="img/mac-light.webp" width="2160" height="1350" alt="Daftar on macOS with the new look: an orange title, dark headings, a diagram, tasks and a table"></picture><figcaption>The new look in the macOS app. This is a real window with the fake demo vault.</figcaption></figure></header>
+<main><section class=""><div class="t"><h2>One colour leads the note</h2><p>Only the title keeps its colour. The other headings take the colour of the text and are set in Literata, a book typeface. Tags and highlights get round corners.</p></div><div class="p"><figure><img src="img/note_light-before.webp" width="411" height="602" alt="A note on Android in light mode, now"><figcaption>Now</figcaption></figure><figure><img src="img/note_light-after.webp" width="411" height="618" alt="A note on Android in light mode, new"><figcaption>New</figcaption></figure></div></section><section class=""><div class="t"><h2>The dark note is calmer too</h2><p>The bright yellow headings are gone. Bold text, links and callouts keep their colours, so a colour still has a meaning.</p></div><div class="p"><figure><img src="img/note_dark-before.webp" width="411" height="602" alt="A note on Android in dark mode, now"><figcaption>Now</figcaption></figure><figure><img src="img/note_dark-after.webp" width="411" height="618" alt="A note on Android in dark mode, new"><figcaption>New</figcaption></figure></div></section><section class=""><div class="t"><h2>A task says its day in words</h2><p>The day stands at the end of the title line. Only a due date that passed is red. The exact date is in the sheet that opens when you hold the task.</p></div><div class="p"><figure><img src="img/today_light-before.webp" width="411" height="640" alt="The Today page on Android, now"><figcaption>Now</figcaption></figure><figure><img src="img/today_light-after.webp" width="411" height="640" alt="The Today page on Android, new"><figcaption>New</figcaption></figure></div></section><section class=""><div class="t"><h2>The board uses the same words</h2><p>A Persian card has its checkbox on the right, where its line starts.</p></div><div class="p"><figure><img src="img/board_light-before.webp" width="411" height="560" alt="The task board on Android, now"><figcaption>Now</figcaption></figure><figure><img src="img/board_light-after.webp" width="411" height="560" alt="The task board on Android, new"><figcaption>New</figcaption></figure></div></section><section class=""><div class="t"><h2>Persian starts on the right</h2><p>The checkbox and the date of a Persian task move to the right side.</p></div><div class="p"><figure><img src="img/persian-before.webp" width="411" height="259" alt="A Persian note on Android, now"><figcaption>Now</figcaption></figure><figure><img src="img/persian-after.webp" width="411" height="259" alt="A Persian note on Android, new"><figcaption>New</figcaption></figure></div></section><section class=""><div class="t"><h2>Job Search says each stage once</h2><p>The heading of the group names the stage, so the cards do not repeat it.</p></div><div class="p"><figure><img src="img/job_search_light-before.webp" width="411" height="760" alt="Job Search on Android, now"><figcaption>Now</figcaption></figure><figure><img src="img/job_search_light-after.webp" width="411" height="760" alt="Job Search on Android, new"><figcaption>New</figcaption></figure></div></section><section class=""><div class="t"><h2>The panda is on the empty pages</h2><p>A small line drawing takes the place of the general icon.</p></div><div class="p"><figure><img src="img/empty_state_ready-before.webp" width="411" height="600" alt="An empty page on Android, now"><figcaption>Now</figcaption></figure><figure><img src="img/empty_state_ready-after.webp" width="411" height="600" alt="An empty page on Android, new"><figcaption>New</figcaption></figure></div></section><section class="wide"><div class="t"><h2>The website looks like the apps</h2><p>Paper, ink and orange replace violet, and the page shows the real app. It follows the light or dark setting of the reader.</p></div><div class="p"><figure><img src="img/web-before.webp" width="1280" height="1100" alt="The top of the Daftar website, now"><figcaption>Now</figcaption></figure><figure><img src="img/web-after.webp" width="1280" height="1100" alt="The top of the Daftar website, new"><figcaption>New</figcaption></figure></div></section></main>
+<div class="end"><footer><div><h2>What to decide</h2><ul>
+<li>Keep the headings in the text colour, or give level 2 a quiet colour.</li>
+<li>Keep Literata for headings, or use the system typeface with the new colours.</li>
+<li>Keep grey for a scheduled day that passed. Only a due day is red.</li></ul></div>
+<div><h2>What is not proven yet</h2><ul>
+<li>The Linux app has the same changes in its code, but it was not run. There is no picture of it here.</li>
+<li>No real phone was used. The Android pictures come from the screenshot tests.</li>
+<li>A computer that has <code>font = "Inter"</code> in its Daftar settings keeps Inter for headings until that line is changed.</li></ul></div></footer></div>
+</body></html>

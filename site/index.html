@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bocetos: design proposals for Daftar</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Design proposals for the Daftar apps, each with its pictures and a PDF.">
+<link rel="icon" href="favicon.png">
+<style>
+@font-face{font-family:Literata;src:url(fonts/literata-600.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#faf9f5,#2f2f2d);--ink:light-dark(#2a2a28,#e2e2dd);--dim:light-dark(#5f5f58,#b0b0a8);--rule:light-dark(#d8d5cc,#4d4d49);--hot:light-dark(#a85200,#e9b87d)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,sans-serif}
+main{max-width:860px;margin:auto;padding:clamp(28px,6vw,72px) clamp(16px,4vw,48px)}
+h1,h2{font-family:Literata,Georgia,serif;font-weight:600;line-height:1.12;margin:0}
+h1{font-size:clamp(32px,5vw,48px);color:var(--hot)}
+h2{font-size:28px}
+p{max-width:62ch;margin:.6em 0 0}
+a{color:var(--hot)}
+article{margin-top:40px;padding-top:32px;border-top:1px solid var(--rule)}
+img{display:block;width:100%;height:auto;margin-top:20px;border:1px solid var(--rule);border-radius:12px}
+small{font-size:15px;color:var(--dim)}
+</style>
+</head>
+<body>
+<main>
+<h1>Bocetos</h1>
+<p>Design proposals for <a href="https://elcuaderno.github.io/">Daftar</a>, the apps for a Markdown vault in Git. <em>Bocetos</em> is Spanish for "sketches".</p>
+<article>
+<h2>A calmer Daftar</h2>
+<p>One colour leads each note, headings are in a book typeface, tasks say their day in words, and the website looks like the apps.</p>
+<p><a href="calm-look/index.html">See it before and after</a> · <a href="calm-look/calm-look.pdf">PDF</a> <small>· 22 December 2026, a proposal</small></p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="calm-look/img/mac-dark.webp"><img src="calm-look/img/mac-light.webp" width="2160" height="1350" alt="Daftar on macOS with the new look"></picture>
+</article>
+</main>
+</body>
+</html>
