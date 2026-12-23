@@ -4,7 +4,7 @@ Design proposals for [Daftar](https://elcuaderno.github.io), the native apps for
 
 | Proposal | Date | State | PDF |
 | --- | --- | --- | --- |
-| [A calmer Daftar](https://elcuaderno.github.io/bocetos/calm-look/) | 2026-12-22 | proposed | [calm-look.pdf](site/calm-look/calm-look.pdf) |
+| [A calmer Daftar](https://elcuaderno.github.io/bocetos/calm-look/) | 2026-12-22 | released | [calm-look.pdf](site/calm-look/calm-look.pdf) |
 
 ## Add a proposal
 
