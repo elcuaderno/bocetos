@@ -4,6 +4,7 @@ Design proposals for [Daftar](https://elcuaderno.github.io), the native apps for
 
 | Proposal | Date | State | PDF |
 | --- | --- | --- | --- |
+| [New faces and colours](https://elcuaderno.github.io/bocetos/faces-and-colours/) | 2026-12-24 | open: the logos and pictures are in use, the themes are not | [faces-and-colours.pdf](site/faces-and-colours/faces-and-colours.pdf) |
 | [A calmer Daftar](https://elcuaderno.github.io/bocetos/calm-look/) | 2026-12-22 | released | [calm-look.pdf](site/calm-look/calm-look.pdf) |
 
 ## Add a proposal
